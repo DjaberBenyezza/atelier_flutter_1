@@ -12,11 +12,15 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       home: Scaffold(
         appBar: AppBar(title: const Text("Atelier 02 - Djaber")),
-        body: const Center(
-          child: Text("Hello World!"),
+        body: Center(
+          child: Column(
+            children: const [
+              Text('Hello World!'),
+              Text('Deuxième texte'),
+            ],
+          ),
         ),
       ),
     );
   }
 }
-
