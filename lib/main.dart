@@ -32,6 +32,18 @@ class MyApp extends StatelessWidget {
               ),
 
               const Text("Autre texte ajouté"),
+
+              Stack(
+                alignment: Alignment.center,
+                children: [
+                  Container(width: 200, height: 200, color: Colors.blue[100]),
+                  const Icon(Icons.star, size: 100, color: Colors.amber),
+                  const Text(
+                    "Superposé !",
+                    style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+                  ),
+                ],
+              ),
             ],
           ),
         ),
