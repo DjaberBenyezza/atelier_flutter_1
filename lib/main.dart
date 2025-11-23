@@ -14,9 +14,24 @@ class MyApp extends StatelessWidget {
         appBar: AppBar(title: const Text("Atelier 02 - Djaber")),
         body: Center(
           child: Column(
-            children: const [
-              Text('Hello World!'),
-              Text('Deuxième texte'),
+            children: [
+              const Text('Hello World!'),
+              const Text('Deuxième texte'),
+
+              Container(
+                margin: const EdgeInsets.all(20),
+                padding: const EdgeInsets.all(16),
+                decoration: BoxDecoration(
+                  color: Colors.blueAccent,
+                  borderRadius: BorderRadius.circular(12),
+                ),
+                child: const Text(
+                  'Boîte stylisée avec Container',
+                  style: TextStyle(color: Colors.white, fontSize: 18),
+                ),
+              ),
+
+              const Text("Autre texte ajouté"),
             ],
           ),
         ),
